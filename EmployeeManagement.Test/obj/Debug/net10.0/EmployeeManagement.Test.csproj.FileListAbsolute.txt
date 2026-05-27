@@ -275,3 +275,9 @@
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/obj/Debug/net10.0/EmployeeManagement.Test.pdb
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/obj/Debug/net10.0/EmployeeManagement.Test.genruntimeconfig.cache
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/obj/Debug/net10.0/ref/EmployeeManagement.Test.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/obj/Debug/net10.0/EmployeeManagement.Test.sourcelink.json
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/bin/Debug/net10.0/Npgsql.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Test/bin/Debug/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll

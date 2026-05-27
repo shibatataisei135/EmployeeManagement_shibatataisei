@@ -1,0 +1,67 @@
+@model EmployeeManagement.Web.Models.EmployeeFormModel
+
+@{
+    ViewData["Title"] = "社員更新 最終確認";
+}
+
+<div class="page-container">
+    <h1>社員更新 最終確認</h1>
+
+    <p>本当に以下の内容で更新してよろしいですか？</p>
+
+    <table border="1">
+        <tr>
+            <th>社員ID</th>
+            <td>@Model.Id</td>
+        </tr>
+        <tr>
+            <th>社員番号</th>
+            <td>@Model.EmployeeNumber</td>
+        </tr>
+        <tr>
+            <th>氏名</th>
+            <td>@Model.EmployeeName</td>
+        </tr>
+        <tr>
+            <th>メールアドレス</th>
+            <td>@Model.Email</td>
+        </tr>
+        <tr>
+            <th>入社日</th>
+            <td>@Model.HireDate</td>
+        </tr>
+        <tr>
+            <th>部門ID</th>
+            <td>@Model.DepartmentId</td>
+        </tr>
+        <tr>
+            <th>部門名</th>
+            <td>@Model.DepartmentName</td>
+        </tr>
+        <tr>
+            <th>在籍状態</th>
+            <td>@Model.Status</td>
+        </tr>
+    </table>
+
+    <div class="button-area">
+        <form asp-controller="Emp" asp-action="Update" method="post">
+            <input type="hidden" name="Mode" value="@Model.Mode" />
+            <input type="hidden" name="Id" value="@Model.Id" />
+            <input type="hidden" name="EmployeeNumber" value="@Model.EmployeeNumber" />
+            <input type="hidden" name="EmployeeName" value="@Model.EmployeeName" />
+            <input type="hidden" name="Email" value="@Model.Email" />
+            <input type="hidden" name="HireDate" value="@Model.HireDate" />
+            <input type="hidden" name="DepartmentId" value="@Model.DepartmentId" />
+            <input type="hidden" name="DepartmentName" value="@Model.DepartmentName" />
+            <input type="hidden" name="Status" value="@Model.Status" />
+
+            <button type="submit" class="btn btn-success">本当に更新する</button>
+        </form>
+
+        <form asp-controller="Emp" asp-action="Edit" method="get">
+            <input type="hidden" name="id" value="@Model.Id" />
+            <button type="submit" class="btn btn-secondary">戻る</button>
+        </form>
+    </div>
+</div>

@@ -21,7 +21,6 @@
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/scopedcss/bundle/EmployeeManagement.Web.styles.css
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/scopedcss/projectbundle/EmployeeManagement.Web.bundle.scp.css
-/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/compressed/7y8owvu3ve-{0}-lugek5hnai-lugek5hnai.gz
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/compressed/q8mi8blsst-{0}-61n19gt1b8-61n19gt1b8.gz
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/compressed/p1wht7panm-{0}-fr7q2aak1r-fr7q2aak1r.gz
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/compressed/jag78b48gk-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -95,3 +94,12 @@
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/EmployeeManagement.Web.pdb
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/EmployeeManagement.Web.genruntimeconfig.cache
 /home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/ref/EmployeeManagement.Web.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/EmployeeManagement.Web.sourcelink.json
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/EmployeeManagement.Web.csproj.AssemblyReference.cache
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/bin/Debug/net10.0/Npgsql.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/bin/Debug/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/Employee.A6823EB5.Up2Date
+/home/fullness/CS_Training/WebApp/EmployeeManagement_shibatataisei/EmployeeManagement.Web/obj/Debug/net10.0/compressed/7y8owvu3ve-{0}-3h24x1dnw2-3h24x1dnw2.gz

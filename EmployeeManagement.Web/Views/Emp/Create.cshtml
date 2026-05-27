@@ -1,0 +1,59 @@
+@model EmployeeManagement.Web.Models.EmployeeFormModel
+
+@{
+    ViewData["Title"] = "社員登録";
+}
+
+<div class="page-container">
+    <h1>社員登録</h1>
+
+    @if (ViewBag.ErrorMessage != null)
+    {
+        <p class="error-message">@ViewBag.ErrorMessage</p>
+    }
+
+    <form asp-controller="Emp" asp-action="Confirm" method="post">
+        <input type="hidden" name="Mode" value="Create" />
+
+        <div class="form-area">
+            <div>
+                <label>社員番号</label>
+                <input type="text" name="EmployeeNumber" value="@Model?.EmployeeNumber" />
+            </div>
+
+            <div>
+                <label>氏名</label>
+                <input type="text" name="EmployeeName" value="@Model?.EmployeeName" />
+            </div>
+
+            <div>
+                <label>メールアドレス</label>
+                <input type="text" name="Email" value="@Model?.Email" />
+            </div>
+
+            <div>
+                <label>入社日</label>
+                <input type="date" name="HireDate" value="@Model?.HireDate" />
+            </div>
+
+            <div>
+                <label>部門ID</label>
+                <input type="number" name="DepartmentId" value="@Model?.DepartmentId" />
+            </div>
+
+            <div>
+                <label>在籍状態</label>
+                <select name="Status">
+                    <option value="在籍">在籍</option>
+                    <option value="休職">休職</option>
+                    <option value="退職">退職</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="button-area">
+            <button type="submit" class="btn btn-primary">登録内容を確認</button>
+            <a asp-controller="Emp" asp-action="Index" class="btn btn-secondary">社員一覧へ戻る</a>
+        </div>
+    </form>
+</div>

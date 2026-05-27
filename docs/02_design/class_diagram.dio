@@ -1,0 +1,295 @@
+<mxfile host="65bd71144e">
+    <diagram id="jB5fPcRqJ0IRfuoplg_S" name="ページ1">
+        <mxGraphModel dx="1391" dy="578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="EmpController" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="79" width="194" height="356" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="-_service" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;align=center;" parent="2" vertex="1">
+                    <mxGeometry y="26" width="194" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="2" vertex="1">
+                    <mxGeometry y="56" width="194" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ EmpIndex()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ [GET]EmpRegister()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;+ [POST]EmpRegister()&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ EmpEdit()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+Create()&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;+ EmpDelete()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;+EmpConfirm()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;+EmpFinalConfirm()&lt;/span&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;+EmpComplete()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="2" vertex="1">
+                    <mxGeometry y="66" width="194" height="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="EmpService" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="450" y="79" width="223" height="266" as="geometry">
+                        <mxRectangle x="390" y="90" width="170" height="30" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="7" value="-_repository" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="6" vertex="1">
+                    <mxGeometry y="26" width="223" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="6" vertex="1">
+                    <mxGeometry y="56" width="223" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;+ GetIndexViewModel()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ ValidateForConfirm()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ Register&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;Employee()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ UpdateEmployee()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ DeleteEmployee()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ExistsEmpoloyee()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="6" vertex="1">
+                    <mxGeometry y="66" width="223" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="EmpRepository" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="720" y="79" width="235" height="266" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="-_employee" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="10" vertex="1">
+                    <mxGeometry y="26" width="235" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="10" vertex="1">
+                    <mxGeometry y="56" width="235" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;+ FindAllEmployees()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ FindEmployeeById()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ RegisterEmployee_name()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ UpdateEmployee()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeleteEmployee()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ExistsByEmpNo()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="10" vertex="1">
+                    <mxGeometry y="66" width="235" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="Employee" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="1090" y="79" width="160" height="326" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="-社員ID" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="26" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="-社員番号" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="56" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="-氏名" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="86" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="-メールアドレス" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="116" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="-入社日" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="146" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="-部門ID" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="176" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="-在籍情報" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="206" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="-登録日時" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="236" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="-更新日時" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="266" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" value="-性別" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="14" vertex="1">
+                    <mxGeometry y="296" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="&lt;table style=&quot;border-collapse:&lt;br/&gt; collapse;width:108pt&quot; width=&quot;144&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot; border=&quot;0&quot;&gt;&lt;br/&gt; &lt;colgroup&gt;&lt;col style=&quot;mso-width-source:userset;mso-width-alt:4608;width:108pt&quot; width=&quot;144&quot;&gt;&lt;br/&gt; &lt;/colgroup&gt;&lt;tbody&gt;&lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員ID&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員番号&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;氏名&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;メールアドレス&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;mso-height-source:userset;height:15.0pt&quot; height=&quot;20&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 15pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;20&quot;&gt;入社日&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito, monospace; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl67&quot; height=&quot;19&quot;&gt;&lt;font class=&quot;font6&quot;&gt;部門&lt;/font&gt;&lt;font class=&quot;font7&quot;&gt;ID&lt;/font&gt;&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;在籍状態&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;登録日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;更新日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;性別&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="250" width="40" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" value="&lt;table style=&quot;border-collapse:&lt;br/&gt; collapse;width:108pt&quot; width=&quot;144&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot; border=&quot;0&quot;&gt;&lt;br/&gt; &lt;colgroup&gt;&lt;col style=&quot;mso-width-source:userset;mso-width-alt:4608;width:108pt&quot; width=&quot;144&quot;&gt;&lt;br/&gt; &lt;/colgroup&gt;&lt;tbody&gt;&lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員ID&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員番号&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;氏名&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;メールアドレス&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;mso-height-source:userset;height:15.0pt&quot; height=&quot;20&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 15pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;20&quot;&gt;入社日&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito, monospace; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl67&quot; height=&quot;19&quot;&gt;&lt;font class=&quot;font6&quot;&gt;部門&lt;/font&gt;&lt;font class=&quot;font7&quot;&gt;ID&lt;/font&gt;&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;在籍状態&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;登録日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;更新日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;性別&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="980" y="220" width="110" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="取得してくれ&lt;div&gt;命令（大きい）&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="490" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="その命令を&lt;div&gt;遂行する手段&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;align=center;fontStyle=4;" parent="1" vertex="1">
+                    <mxGeometry x="766" y="492.5" width="120" height="35" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="1" vertex="1">
+                    <mxGeometry x="600" y="505" width="188.5" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="最終確認画面を出したい場合controllerにconfirmメソッドを入れること。ではどの場合にservice,repositoriにconfirmメソッドを入れるか。そもそも必要なのか疑問であるが、もし入れるならどんな場面だろう。&lt;br&gt;例えば、この社員を消去したいですって時に社員IDだけを入力して、消去をしたい、でもその時そのIDに対応している人、部門を探さなきゃいけない。&lt;div&gt;あとcontrollクラスにEmpResisteにしたけど、違う気がするeditでよくね？r&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="540" width="680" height="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="department" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="1090" y="444" width="160" height="86" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="-部門ID" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="31" vertex="1">
+                    <mxGeometry y="26" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" value="-部門名" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="31" vertex="1">
+                    <mxGeometry y="56" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=default;" parent="1" target="7" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="384" y="120" as="sourcePoint"/>
+                        <mxPoint x="434" y="70" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="35" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;strokeColor=default;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="673" y="120" as="sourcePoint"/>
+                        <mxPoint x="720" y="120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="36" value="&lt;span style=&quot;font-family: monospace; font-size: 0px; text-align: start; background-color: rgb(251, 251, 251);&quot;&gt;%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22%22%20style%3D%22endArrow%3Dnone%3Bdashed%3D1%3Bhtml%3D1%3BdashPattern%3D1%203%3BstrokeWidth%3D2%3BentryX%3D0%3BentryY%3D0.5%3BentryDx%3D0%3BentryDy%3D0%3BstrokeColor%3Ddefault%3B%22%20edge%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20width%3D%2250%22%20height%3D%2250%22%20relative%3D%221%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%22954%22%20y%3D%22120%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%221090%22%20y%3D%22120%22%20as%3D%22targetPoint%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E&lt;/span&gt;" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;" parent="1" source="40" target="15" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="954" y="120" as="sourcePoint"/>
+                        <mxPoint x="1020" y="120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="37" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=-0.021;entryY=0.155;entryDx=0;entryDy=0;strokeColor=default;entryPerimeter=0;" parent="1" target="31" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="955" y="150" as="sourcePoint"/>
+                        <mxPoint x="1091" y="150" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="38" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="390" y="79" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;" parent="1" target="40" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="954" y="120" as="sourcePoint"/>
+                        <mxPoint x="1090" y="120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="40" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="990" y="90" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="41" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="1000" y="235" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="664.25" y="49" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" value="LoginController" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="190" y="660" width="160" height="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="54" value="-_service" style="whiteSpace=wrap;html=1;align=center;" parent="43" vertex="1">
+                    <mxGeometry y="26" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="45" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;+ ShowLoginForm()&lt;br&gt;&lt;br&gt;&lt;div&gt;+ Login()&lt;br&gt;&lt;br&gt;+ Logout()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="43" vertex="1">
+                    <mxGeometry y="56" width="160" height="144" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="LoginService" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="460" y="660" width="160" height="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="55" value="-_repository" style="whiteSpace=wrap;html=1;align=center;" parent="47" vertex="1">
+                    <mxGeometry y="26" width="160" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent;&quot;&gt;+ Authenticate()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: rgb(63, 63, 63);&quot;&gt;+ ConfirmPassword()&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="47" vertex="1">
+                    <mxGeometry y="66" width="160" height="124" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="LoginRepository" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="700" y="660" width="160" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="-_login" style="whiteSpace=wrap;html=1;align=center;" parent="50" vertex="1">
+                    <mxGeometry y="26" width="160" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" value="+FindById()" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="50" vertex="1">
+                    <mxGeometry y="66" width="160" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="52" value="Login" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="970" y="660" width="160" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="53" value="-ログインID&lt;div&gt;-パスワード&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="52" vertex="1">
+                    <mxGeometry y="26" width="160" height="44" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=0;entryY=0;entryDx=0;entryDy=0;strokeColor=default;" parent="1" target="55" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="350" y="687.29" as="sourcePoint"/>
+                        <mxPoint x="460" y="680" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="58" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;strokeColor=default;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="617.25" y="694.29" as="sourcePoint"/>
+                        <mxPoint x="700" y="694" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="59" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;strokeColor=default;entryX=-0.003;entryY=0.135;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="53" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="860" y="694.29" as="sourcePoint"/>
+                        <mxPoint x="907" y="694.29" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="60" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="380" y="630" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="61" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="630" y="640" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="62" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="895" y="640" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="63" value="DeptController" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="160" y="930" width="194" height="236" as="geometry"/>
+                </mxCell>
+                <mxCell id="64" value="-_service" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;align=center;" parent="63" vertex="1">
+                    <mxGeometry y="26" width="194" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="65" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="63" vertex="1">
+                    <mxGeometry y="56" width="194" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="66" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeptIndex()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeptRegister()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeptEdit()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeptDelete()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+DeptConfirm&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="63" vertex="1">
+                    <mxGeometry y="66" width="194" height="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="67" value="DeptService" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="930" width="223" height="226" as="geometry">
+                        <mxRectangle x="390" y="90" width="170" height="30" as="alternateBounds"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="68" value="-_repository" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="67" vertex="1">
+                    <mxGeometry y="26" width="223" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="69" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="67" vertex="1">
+                    <mxGeometry y="56" width="223" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="70" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;+ExistsDepatment()&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(63, 63, 63);&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;+ GetDepartmentList()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&amp;nbsp;+RegisterDepartment()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ UpdateDepartment()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ DeleteDepartment()&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="67" vertex="1">
+                    <mxGeometry y="66" width="223" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="71" value="DeptRepository" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="690" y="930" width="235" height="226" as="geometry"/>
+                </mxCell>
+                <mxCell id="72" value="-_employee" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="71" vertex="1">
+                    <mxGeometry y="26" width="235" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="73" value="" style="line;strokeWidth=1;rotatable=0;dashed=0;labelPosition=right;align=left;verticalAlign=middle;spacingTop=0;spacingLeft=6;points=[];portConstraint=eastwest;" parent="71" vertex="1">
+                    <mxGeometry y="56" width="235" height="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ FindAllDepartments()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ FindDepartmentById()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ RegisterDepartment()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ UpdateDepartment()&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#000000&quot;&gt;+ DeleteDepartment()&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="71" vertex="1">
+                    <mxGeometry y="66" width="235" height="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="86" value="&lt;table style=&quot;border-collapse:&lt;br/&gt; collapse;width:108pt&quot; width=&quot;144&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot; border=&quot;0&quot;&gt;&lt;br/&gt; &lt;colgroup&gt;&lt;col style=&quot;mso-width-source:userset;mso-width-alt:4608;width:108pt&quot; width=&quot;144&quot;&gt;&lt;br/&gt; &lt;/colgroup&gt;&lt;tbody&gt;&lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員ID&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員番号&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;氏名&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;メールアドレス&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;mso-height-source:userset;height:15.0pt&quot; height=&quot;20&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 15pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;20&quot;&gt;入社日&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito, monospace; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl67&quot; height=&quot;19&quot;&gt;&lt;font class=&quot;font6&quot;&gt;部門&lt;/font&gt;&lt;font class=&quot;font7&quot;&gt;ID&lt;/font&gt;&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;在籍状態&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;登録日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;更新日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;性別&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="1101" width="40" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="87" value="&lt;table style=&quot;border-collapse:&lt;br/&gt; collapse;width:108pt&quot; width=&quot;144&quot; cellspacing=&quot;0&quot; cellpadding=&quot;0&quot; border=&quot;0&quot;&gt;&lt;br/&gt; &lt;colgroup&gt;&lt;col style=&quot;mso-width-source:userset;mso-width-alt:4608;width:108pt&quot; width=&quot;144&quot;&gt;&lt;br/&gt; &lt;/colgroup&gt;&lt;tbody&gt;&lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員ID&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;社員番号&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;氏名&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;メールアドレス&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;mso-height-source:userset;height:15.0pt&quot; height=&quot;20&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 15pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;20&quot;&gt;入社日&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito, monospace; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl67&quot; height=&quot;19&quot;&gt;&lt;font class=&quot;font6&quot;&gt;部門&lt;/font&gt;&lt;font class=&quot;font7&quot;&gt;ID&lt;/font&gt;&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;在籍状態&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;登録日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:28.0pt&quot; height=&quot;37&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 28pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;37&quot;&gt;更新日時&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;br/&gt; &lt;tr style=&quot;height:14.0pt&quot; height=&quot;19&quot;&gt;&lt;br/&gt;  &lt;td style=&quot;height: 14pt; width: 108pt; font-size: 11pt; color: black; font-family: Carlito; border-top: 0.5pt solid rgb(68, 179, 225); border-right: none; border-bottom: 0.5pt solid rgb(68, 179, 225); border-left: none; background: rgb(255, 242, 204);&quot; width=&quot;144&quot; class=&quot;xl66&quot; height=&quot;19&quot;&gt;性別&lt;/td&gt;&lt;br/&gt; &lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="950" y="1071" width="110" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="91" value="department" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" parent="1" vertex="1">
+                    <mxGeometry x="1060" y="1295" width="160" height="86" as="geometry"/>
+                </mxCell>
+                <mxCell id="92" value="-部門ID" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="91" vertex="1">
+                    <mxGeometry y="26" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="93" value="-部門名" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" parent="91" vertex="1">
+                    <mxGeometry y="56" width="160" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="94" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=default;" parent="1" target="68" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="354" y="971" as="sourcePoint"/>
+                        <mxPoint x="404" y="921" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="95" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;strokeColor=default;" parent="1" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="643" y="971" as="sourcePoint"/>
+                        <mxPoint x="690" y="971" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="97" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;entryX=-0.021;entryY=0.155;entryDx=0;entryDy=0;strokeColor=default;entryPerimeter=0;" parent="1" target="91" edge="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="925" y="1001" as="sourcePoint"/>
+                        <mxPoint x="1061" y="1001" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="98" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="360" y="930" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="101" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="970" y="1086" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="102" value="&amp;lt;&amp;lt;use&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="634.25" y="900" width="60" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="104" value="" style="edgeStyle=none;html=1;" parent="1" target="55" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="569.7297297297298" y="728" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

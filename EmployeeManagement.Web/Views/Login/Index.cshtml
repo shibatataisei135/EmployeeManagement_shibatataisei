@@ -1,0 +1,26 @@
+@{
+    ViewData["Title"] = "ログイン";
+}
+
+<h1>社員情報管理システム</h1>
+
+<h2>ログイン</h2>
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <p style="color:red;">@ViewBag.ErrorMessage</p>
+}
+
+<form asp-controller="Login" asp-action="Login" method="post">
+    <div>
+        <label>社員ID</label>
+        <input type="text" name="id" />
+    </div>
+
+    <div>
+        <label>パスワード</label>
+        <input type="password" name="password" />
+    </div>
+
+    <button type="submit">ログイン</button>
+</form>

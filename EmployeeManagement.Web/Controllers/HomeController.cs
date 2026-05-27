@@ -1,24 +1,18 @@
-using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
-using EmployeeManagement.Web.Models;
 
 namespace EmployeeManagement.Web.Controllers;
 
+/// <summary>
+/// ホーム画面を扱うController
+/// </summary>
 public class HomeController : Controller
 {
+    /// <summary>
+    /// ホーム画面を表示する
+    /// </summary>
+    [HttpGet]
     public IActionResult Index()
     {
         return View();
-    }
-
-    public IActionResult Privacy()
-    {
-        return View();
-    }
-
-    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    public IActionResult Error()
-    {
-        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
     }
 }

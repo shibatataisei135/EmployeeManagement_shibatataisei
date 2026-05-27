@@ -1,0 +1,27 @@
+@model EmployeeManagement.Web.Models.DeptFormModel
+
+@{
+    ViewData["Title"] = "部門登録確認";
+}
+
+<div class="page-container">
+    <h1>部門登録確認</h1>
+
+    <p>以下の内容で登録してよろしいですか？</p>
+
+    <table border="1">
+        <tr>
+            <th>部門名</th>
+            <td>@Model.DeptName</td>
+        </tr>
+    </table>
+
+    <div class="button-area">
+        <form asp-controller="Dept" asp-action="Register" method="post">
+            <input type="hidden" name="DeptName" value="@Model.DeptName" />
+            <button type="submit" class="btn btn-success">この内容で登録する</button>
+        </form>
+
+        <a asp-controller="Dept" asp-action="Create" class="btn btn-secondary">戻る</a>
+    </div>
+</div>

@@ -1,0 +1,34 @@
+@model List<EmployeeManagement.Web.Infrastructures.Entities.DeptEntity>
+
+@{
+    ViewData["Title"] = "部門一覧";
+}
+
+<div class="page-container">
+    <h1>社員情報管理システム</h1>
+
+    <h2>部門一覧</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>部門ID</th>
+                <th>部門名</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var department in Model)
+            {
+                <tr>
+                    <td>@department.Id</td>
+                    <td>@department.DeptName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <div class="button-area">
+        <a asp-controller="Dept" asp-action="Create" class="btn btn-primary">部門登録</a>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">ホームへ戻る</a>
+    </div>
+</div>

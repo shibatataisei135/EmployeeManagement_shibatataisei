@@ -1,8 +1,17 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "ホーム";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="page-container">
+    <h1>社員情報管理システム</h1>
+
+    <h2>ホーム</h2>
+
+    <p>操作する機能を選択してください。</p>
+
+    <div class="button-area">
+        <a asp-controller="Emp" asp-action="Index" class="btn btn-primary">社員一覧を見る</a>
+        <a asp-controller="Dept" asp-action="Index" class="btn btn-primary">部門一覧を見る</a>
+        <a asp-controller="Login" asp-action="Logout" class="btn btn-secondary">ログアウト</a>
+    </div>
 </div>

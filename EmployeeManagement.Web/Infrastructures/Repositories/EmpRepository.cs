@@ -99,4 +99,12 @@ public class EmpRepository
 
         _context.SaveChanges();
     }
+    /// <summary>
+/// メールアドレスが既に存在するか確認する
+/// </summary>
+public bool ExistsEmail(string? email)
+{
+    return _context.Employees
+        .Any(e => e.Email == email);
+}
 }

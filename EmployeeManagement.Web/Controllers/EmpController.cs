@@ -65,14 +65,13 @@ public class EmpController : Controller
     /// <summary>
     /// 社員情報を登録する
     /// </summary>
-    [HttpPost]
-    public IActionResult Register(EmployeeFormModel form)
-    {
-        _empService.RegisterEmployee(form);
+[HttpPost]
+public IActionResult Register(EmployeeFormModel form)
+{
+    _empService.RegisterEmployee(form);
 
-        return RedirectToAction("Complete");
-    }
-
+    return RedirectToAction("Index", "Emp");
+}
     /// <summary>
     /// 社員登録完了画面を表示する
     /// </summary>

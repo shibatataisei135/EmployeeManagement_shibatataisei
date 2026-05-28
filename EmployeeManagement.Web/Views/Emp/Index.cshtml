@@ -5,9 +5,12 @@
 }
 
 <div class="page-container">
-    <h1>社員情報管理システム</h1>
+    <h1>社員一覧</h1>
 
-    <h2>社員一覧</h2>
+    <div class="button-area">
+        <a asp-controller="Emp" asp-action="Create" class="btn btn-primary">社員登録</a>
+        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">ホームへ戻る</a>
+    </div>
 
     <table border="1">
         <thead>
@@ -15,6 +18,7 @@
                 <th>社員ID</th>
                 <th>社員番号</th>
                 <th>氏名</th>
+                <th>部門名</th>
             </tr>
         </thead>
         <tbody>
@@ -24,19 +28,17 @@
                     <td>@employee.Id</td>
                     <td>@employee.EmployeeNumber</td>
                     <td>
-                        <a asp-controller="Emp" asp-action="Index" asp-route-selectedId="@employee.Id">
+                        <a asp-controller="Emp"
+                           asp-action="Index"
+                           asp-route-selectedId="@employee.Id">
                             @employee.EmployeeName
                         </a>
                     </td>
+                    <td>@employee.DepartmentName</td>
                 </tr>
             }
         </tbody>
     </table>
-
-    <div class="button-area">
-        <a asp-controller="Emp" asp-action="Create" class="btn btn-primary">社員登録</a>
-        <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">ホームへ戻る</a>
-    </div>
 
     <hr />
 
@@ -44,10 +46,16 @@
 
     @if (Model.SelectedEmployee == null)
     {
-        <p>社員一覧から社員を選択してください。</p>
+        <div class="info-box">
+            社員一覧から社員を選択してください。
+        </div>
     }
     else
     {
+        <div class="info-box">
+            選択された社員情報
+        </div>
+
         <table border="1">
             <tr>
                 <th>社員ID</th>
@@ -74,18 +82,25 @@
                 <td>@Model.SelectedEmployee.DepartmentId</td>
             </tr>
             <tr>
+                <th>部門名</th>
+                <td>@Model.SelectedDepartmentName</td>
+            </tr>
+            <tr>
                 <th>在籍状態</th>
                 <td>@Model.SelectedEmployee.Status</td>
             </tr>
         </table>
 
-       <div class="button-area">
-    <a asp-controller="Emp"
-       asp-action="Edit"
-       asp-route-id="@Model.SelectedEmployee.Id"
-       class="btn btn-success">更新</a>
+        <div class="button-area">
+            <a asp-controller="Emp"
+               asp-action="Edit"
+               asp-route-id="@Model.SelectedEmployee.Id"
+               class="btn btn-success">更新</a>
 
-    <a href="#" class="btn btn-danger">削除</a>
-</div>
+            <a asp-controller="Emp"
+               asp-action="DeleteConfirm"
+               asp-route-id="@Model.SelectedEmployee.Id"
+               class="btn btn-danger">削除</a>
+        </div>
     }
 </div>
